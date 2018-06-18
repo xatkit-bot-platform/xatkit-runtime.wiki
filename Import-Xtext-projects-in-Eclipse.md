@@ -13,7 +13,7 @@ This page details how to import jarvis' language projects into an existing Eclip
 
 # Import language-related projects
 
-Before any Eclipse-related operation, make sure you have built jarvis core components and jarvis Eclipse plugins.
+Before any Eclipse-related operation, make sure you have built [jarvis core components](https://github.com/gdaniel/jarvis/wiki/Build-jarvis/_edit#build-jarvis-core-components) and [jarvis Eclipse plugins](https://github.com/gdaniel/jarvis/wiki/Build-jarvis/_edit#build-jarvis-eclipse-optional-components).
 
 Start a new instance of your Eclipse installation.
 
