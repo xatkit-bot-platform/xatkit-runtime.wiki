@@ -17,13 +17,15 @@ Before any Eclipse-related operation, make sure you have built [jarvis core comp
 
 Start a new instance of your Eclipse installation.
 
-Import jarvis *module* and *intent* projects using **File->Import->Maven->Existing Maven Projects**
+Import jarvis *module*, *intent*, and *orchestration* projects using **File->Import->Maven->Existing Maven Projects**
 
 Eclipse will import the maven projects and build their MANIFEST.MF file in each project's **META-INF** directory
 
 Open *module* MANIFEST.MF file. In **General Information->ID** change the default value *module* to **fr.zelus.jarvis.module** (see [related issue](https://github.com/gdaniel/jarvis/issues/13))
 
 Open *intent* MANIFEST.MF file. In **General Information->ID** change the default value *intent* to **fr.zelus.jarvis.intent** (see [related issue](https://github.com/gdaniel/jarvis/issues/13))
+
+Open *orchestration* MANIFEST.MF file. In **General Information->ID** change the default value *orchestration* to **fr.zelus.jarvis.orchestration** (see [related issue](https://github.com/gdaniel/jarvis/issues/13))
 
 Import the language related projects using **File->Import->Maven->Existing Maven Projects**, and select the language-related projects to import in <jarvis>/languages folder.
 
