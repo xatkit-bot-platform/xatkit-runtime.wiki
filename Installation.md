@@ -6,29 +6,30 @@ Jarvis is composed of two artifacts: a language editor available as a collection
 
 Jarvis Eclipse plugins are developed on top of **Eclipse Modeling Platform 2018-09**, that can be downloaded from the official [Eclipse website](https://www.eclipse.org/downloads/packages/release/2018-09/r/eclipse-modeling-tools). Note that previous version of Eclipse should work, but are not officially supported.
 
-The plugins are bundled in an Eclipse update site. You can paste [this link]() to the `Help > Install New Software >Work with` field.
+The plugins are bundled in an Eclipse update site. You can paste [this link]() to the `Help > Install New Software >Work with` field. This will display the *Jarvis category*, that contains a single feature *Jarvis DSLs*. Select the feature and click `Next`.
 
 ![Jarvis Plugins Installation](img/eclipse-update.png)
 
-are bundled in an [update site](). You can install it in an existing Eclipse application 
+Eclipse will compute the dependencies and present a summary of the installation (since the feature is self-contained this summary should only contain the one selected before), click on `Next`,  accept the terms of the license, and click on `finish`.
 
-Jarvis latest release can be installed by downloading the `no-dep` jar available here (todo, put the jar online).
+**Note:** Jarvis Eclipse plugins are released under the [EPL v2 license](https://www.eclipse.org/legal/epl-2.0/).
 
-    cd jarvis-folder/
+During the installation a warning pop-up will appear, asking if you are sure you want to install unsigned content, click on `Install Anyway`.
 
-You can check that your Jarvis jar is well configured by downlading the sample configuration file from the [tutorial](), and start the bot by uting the sample configuration file path as its argument.
+Once done, restart your Eclipse. You can check that the Jarvis DSLs have been installed correctly by navigating to `Help > About Eclipse IDE > Installation Details > Installed Software`, and check that there is an entry named `Jarvis DSLs`.
 
-    java -jar jarvis-nodep /path/to/the/tutorial/configuration/file
+![Installed Jarvis DSLs](img/installed-jarvis-dsls.png)
 
-If the bot started successfully the console should output something like this:
+
+
+## Download Jarvis Execution Engine
+
+Jarvis execution engine is packaged as a standalone `jar` application that can be downloaded [here](). You can check that the framework's requirements are fulfilled by running 
+
+```bash
+java -jar jarvis.jar
 ```
-[INFO]  14:46:45,173 - Starting DialogFlow Client
-[INFO]  14:46:48,553 - Creating JarvisServer
-[INFO]  14:46:48,554 - No port to listen to specified, using the default port 5 000
-[INFO]  14:46:50,295 - Using default context variable timeout (2s)
-[INFO]  14:46:50,296 - Starting JarvisServer
-[INFO]  14:46:50,298 - JarvisServer started, listening on 0.0.0.0/0.0.0.0:5 000
-[INFO]  14:46:50,298 - Jarvis bot started
-```
 
-If an error occurred when starting the bot please have a look at our referenced [Troubleshootings](https://github.com/gdaniel/jarvis/wiki/Troubleshooting) to check if there is a quick fix for it. If you don't find any answer in the wiki do not hesitate to open a [new issue](https://github.com/gdaniel/jarvis/issues) on our tracker.
+**Note:** Jarvis requires Java 8, you can download it from the [Oracle website](https://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html). Support for Java 9 and 10 is planed for a future release (see [this issue](https://github.com/SOM-Research/jarvis/issues/107) for more information).
+
+Click [here](Getting-Started) to continue this tutorial and create your first bot with Jarvis!
