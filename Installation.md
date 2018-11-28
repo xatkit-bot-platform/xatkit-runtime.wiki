@@ -1,3 +1,17 @@
+Jarvis is composed of two artifacts: a language editor available as a collection of eclipse plugins, and a runtime engine implemented in java. In this tutorial we show how to install these components and check they are correctly configured.
+
+*Duration: 10 minutes*
+
+## Install Jarvis Eclipse plugins
+
+Jarvis Eclipse plugins are developed on top of **Eclipse Modeling Platform 2018-09**, that can be downloaded from the official [Eclipse website](https://www.eclipse.org/downloads/packages/release/2018-09/r/eclipse-modeling-tools). Note that previous version of Eclipse should work, but are not officially supported.
+
+The plugins are bundled in an Eclipse update site. You can paste [this link]() to the `Help > Install New Software >Work with` field.
+
+![https://github.com/username/repository/blob/master/img/octocat.png|alt=octocat]]
+
+are bundled in an [update site](). You can install it in an existing Eclipse application 
+
 Jarvis latest release can be installed by downloading the `no-dep` jar available here (todo, put the jar online).
 
     cd jarvis-folder/
