@@ -8,7 +8,7 @@ Jarvis Eclipse plugins are developed on top of **Eclipse Modeling Platform 2018-
 
 The plugins are bundled in an Eclipse update site. You can paste [this link]() to the `Help > Install New Software >Work with` field.
 
-![Jarvis Plugins Installation](https://github.com/som-research/jarvis.wiki/blob/master/img/eclipse-update.png)
+![Jarvis Plugins Installation](img/eclipse-update.png)
 
 are bundled in an [update site](). You can install it in an existing Eclipse application 
 
