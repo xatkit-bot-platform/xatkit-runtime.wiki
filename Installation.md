@@ -27,7 +27,7 @@ Once done, restart your Eclipse. You can check that the Jarvis DSLs have been in
 Jarvis execution engine is packaged as a standalone `jar` application that can be downloaded [here](). You can check that the framework's requirements are fulfilled by running 
 
 ```bash
-java -jar jarvis.jar
+$ java -jar jarvis.jar
 ```
 
 **Note:** Jarvis requires Java 8, you can download it from the [Oracle website](https://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html). Support for Java 9 and 10 is planed for a future release (see [this issue](https://github.com/SOM-Research/jarvis/issues/107) for more information).
