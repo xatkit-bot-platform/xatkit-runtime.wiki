@@ -1,4 +1,4 @@
-In this tutorial we show how to create a simple chatbot that greets users and deploy it on the Slack platform. This tutorial requires to have a working Jarvis installation, see [here](Installation) for more details on how to install the different Jarvis components.
+In this tutorial we show how to create a simple chatbot that greets users on the Slack platform. This tutorial requires to have a working Jarvis installation, see [here](Installation) for more details on how to install the different Jarvis components.
 
 *Duration: 15 minutes*
 
@@ -33,6 +33,7 @@ There are several things going on in this execution file:
 
 - The first line imports the Intent library we defined earlier. Jarvis execution editor supports library imports from platform location (e.g. `Project/Library.xmi`), as well as absolute paths (e.g. `/Users/[...]/Library.xmi`).
 - The second line import the *Slack* [Platform](), which contains a set of actions that can be invoked to interact with Slack. The *Slack Platform* is a [Jarvis Core Platform]() that can be imported using its name, without specifying its path.
+- The third line specifies the **provider** that will be used by the bot to receive user intents. The Slack Platform provides a default *SlackIntentProvider* that listens to public channels and direct messages sent to the bot. Alternative Slack providers can be found in the [Slack Platform page](Slack-Platform).
 - The rest of the execution file define an **execution rule**, that binds an imported intent to actions from the imported platforms. Our rule takes as its input the **HowAreYou** intent previously defined, and binds it to the **Slack.Reply** action, that takes a message as its parameter and sends it to the user using the channel he/she used to interact with the bot.
 
 Saving the `TutorialExecution.execution` file also creates a compiled `TutorialExecution.xmi` file, that will be used later to deploy the chatbot. Note that an execution file can contain as many execution rules as you want, and an intent can be bound to multiple actions by specifying them on new lines.
