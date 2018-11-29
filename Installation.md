@@ -4,7 +4,7 @@ Jarvis is composed of two artifacts: a language editor available as a collection
 
 ## Install Jarvis Eclipse plugins
 
-Jarvis Eclipse plugins are developed on top of **Eclipse Modeling Platform 2018-09**, that can be downloaded from the official [Eclipse website](https://www.eclipse.org/downloads/packages/release/2018-09/r/eclipse-modeling-tools). Note that previous version of Eclipse should work, but are not officially supported.
+Jarvis Eclipse plugins are developed on top of the **Eclipse Modeling Platform 2018-09**, that can be downloaded from the official [Eclipse website](https://www.eclipse.org/downloads/packages/release/2018-09/r/eclipse-modeling-tools). Note that previous versions of Eclipse should work, but are not officially supported.
 
 The plugins are bundled in an Eclipse update site. You can paste [this link]() to the `Help > Install New Software >Work with` field. This will display the *Jarvis category*, that contains a single feature *Jarvis DSLs*. Select the feature and click `Next`.
 
