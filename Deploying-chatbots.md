@@ -74,12 +74,12 @@ $ touch jarvis-tutorial.properties
 
 ```properties
 # Execution file describing the bot's logic
-jarvis.execution.model 				= <Path to the TutorialExecution.xmi file>
+jarvis.execution.model 			= <Path to the TutorialExecution.xmi file>
 # DialogFlow configuration
 jarvis.dialogflow.projectId 		= <Your DialogFlow Project ID>
 jarvis.dialogflow.credentials.path 	= <Path to your Service Account JSON key>
 # Slack configuration
-jarvis.slack.token 					= <Slack Bot User OAuth token>
+jarvis.slack.token 			= <Slack Bot User OAuth token>
 ```
 
 The configuration file contains several information:
