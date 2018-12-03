@@ -116,6 +116,6 @@ Note that the bot can recognize variations of the specified *training sentences*
 
 In this tutorial we have shown how to use the Jarvis framework to define a simple chatbot that greets users on Slack. We have presented the configuration steps required to deploy the chatbot over DialogFlow and Slack, and shown how to configure the Jarvis runtime engine to setup and run the defined chatbot.
 
-You can continue reading [here](Advanced-Intents) to get more details on advanced intent definition, and learn how to define contextual information and fallback messages. You can also have a look on the [available platforms]() and start using additional actions in your chatbot. If you are interested in developing your own platform implementation for Jarvis check our [developer resources]().
+You can continue reading [here](Managing-Contexts) to get more details on advanced intent definition, and learn how to define contextual information and fallback messages. You can also have a look on the [available platforms]() and start using additional actions in your chatbot. If you are interested in developing your own platform implementation for Jarvis check our [developer resources]().
 
 If you encounter any issue running this tutorial or using the framework do not hesitate to [open an issue](https://github.com/SOM-Research/jarvis/issues), you will get an answer from the team in [less than 72 hours]() :)
