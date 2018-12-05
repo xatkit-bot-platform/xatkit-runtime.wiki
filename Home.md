@@ -36,13 +36,13 @@ Jarvis provides a set of pre-packaged *platforms* that can be used in your execu
 
 The table below shows the current platforms embedded with the framework, whether they define a *provider*, as well as their development status. Note that each platform has a specific issue label on our [issue tracker](https://github.com/SOM-Research/jarvis/issues), use them if you have a question related to a specific platform!
 
-| Platform                                       | Provider           | Status            |
-| ---------------------------------------------- | ------------------ | ----------------- |
-| [Core](CorePlatform)                           | no                 | Supported         |
-| [Discord](platforms/DiscordPlatform)           | yes (intents)      | Supported         |
-| [Generic_Chat](platforms/Generic_ChatPlatform) | yes***** (intents) | Under development |
-| [Github](platforms/GithubPlatform)             | yes (events)       | Under development |
-| [Log](platforms/LogPlatform)                   | no                 | Supported         |
-| [Slack](platforms/SlackPlatform)               | yes (intents)      | Supported         |
+| Platform                             | Provider           | Status            |
+| ------------------------------------ | ------------------ | ----------------- |
+| [Core](CorePlatform)                 | no                 | Supported         |
+| [Discord](DiscordPlatform)           | yes (intents)      | Supported         |
+| [Generic_Chat](Generic_ChatPlatform) | yes***** (intents) | Under development |
+| [Github](GithubPlatform)             | yes (events)       | Under development |
+| [Log](LogPlatform)                   | no                 | Supported         |
+| [Slack](SlackPlatform)               | yes (intents)      | Supported         |
 
 [*] The *Generic_Chat* platform provides a special *EventProvider* that is set at runtime using the Jarvis configuration. More information on this platform available [here](platforms/Generic_ChatPlatform.md).
