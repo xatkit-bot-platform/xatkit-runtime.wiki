@@ -38,7 +38,7 @@ The table below shows the current platforms embedded with the framework, whether
 
 | Platform                                       | Provider           | Status            |
 | ---------------------------------------------- | ------------------ | ----------------- |
-| [Core](platforms/CorePlatform)                 | no                 | Supported         |
+| [Core](CorePlatform)                           | no                 | Supported         |
 | [Discord](platforms/DiscordPlatform)           | yes (intents)      | Supported         |
 | [Generic_Chat](platforms/Generic_ChatPlatform) | yes***** (intents) | Under development |
 | [Github](platforms/GithubPlatform)             | yes (events)       | Under development |
