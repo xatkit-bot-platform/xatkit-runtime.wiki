@@ -6,6 +6,9 @@ This page details how to import jarvis' language projects into an existing Eclip
 * m2e Maven for Eclipse 
 * m2e slf4j over logback logging (2)
 * m2e connector for build-helper-maven-plugin (2)
+* XText SDK
+* XTend IDE
+* xcore
 
 (1) jarvis' language projects are developed and tested in Eclipse Oxygen and Neon. There is no warranty that the provided solution works for older versions of Eclipse.
 
