@@ -8,6 +8,8 @@ Jarvis Eclipse plugins are developed on top of the **Eclipse Modeling Platform 2
 
 The plugins are bundled in an Eclipse update site. You can paste [this link](https://som-research.github.io/jarvis-docs/releases/v1.0.0/update/) to the `Help > Install New Software >Work with` field. This will display the *Jarvis category*, that contains a single feature *Jarvis DSLs*. Select the feature and click `Next`.
 
+> You can alternatively download the zipped version of the update site [here](https://github.com/SOM-Research/jarvis/releases/download/v1.0.0/jarvis-update-site_1.0.0.zip)
+
 ![Jarvis Plugins Installation](img/eclipse-update.png)
 
 Eclipse will compute the dependencies and present a summary of the installation (since the feature is self-contained this summary should only contain the one selected before), click on `Next`,  accept the terms of the license, and click on `finish`.
