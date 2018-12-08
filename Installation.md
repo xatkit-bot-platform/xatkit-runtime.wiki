@@ -24,7 +24,7 @@ Once done, restart your Eclipse. You can check that the Jarvis DSLs have been in
 
 ## Download Jarvis Execution Engine
 
-Jarvis execution engine is packaged as a standalone `jar` application that can be downloaded [here](). You can check that the framework's requirements are fulfilled by running 
+Jarvis execution engine is packaged as a standalone `jar` application that can be downloaded [here](https://github.com/SOM-Research/jarvis/releases/download/v1.0.0/jarvis_1.0.0.jar). You can check that the framework's requirements are fulfilled by running 
 
 ```bash
 $ java -jar jarvis.jar
