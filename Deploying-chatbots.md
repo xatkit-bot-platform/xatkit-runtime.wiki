@@ -88,6 +88,9 @@ The configuration file contains several information:
 - The DialogFlow configuration properties specify the **Project ID** of the agent to use to match user intents, and the **path** to the JSON file generated for the created service account. These information can be retrieved from your Agent configuration page.
 - The Slack configuration property specifies the **User Bot OAuth token** that has been generated after installing your Slack app, and allows the framework to interact with Slack on behalf of the created app.
 
+> **Useful Tips**
+> The paths used in the configuration file can be either absolute or relative. Note that relative paths are resolved based on the `jarvis.jar` location, not the configuration file one (learn more on this issue [here](https://github.com/SOM-Research/jarvis/issues/202))
+
 Everything is now ready to deploy and run your bot! Navigate to the folder containing the `jarvis.jar` file, and run the following command:
 
 ```bash
