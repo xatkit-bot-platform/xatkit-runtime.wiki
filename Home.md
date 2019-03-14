@@ -21,7 +21,7 @@ These assets constitute the input of the **Jarvis Runtime** component that start
 There are several benefits in using this modular architecture to specify chatbots:
 
 - The **Jarvis Modeling Language**  packages decouple the different dimensions of a chatbot definition, facilitating the reuse of each dimension across several chatbots. As an example, the Slack platform definition (that provides actions to send messages on specific Slack channels) can be reused in all chatbots interacting with Slack.
-- Each sub-language is totally independent of the concrete *intent recognition provider*, and Jarvis allows to define messaging actions that are independent of the targeted messaging platforms (more information [here](Generic_ChatPlatform), easing the maintenance and evolution of the chatbot.
+- Each sub-language is totally independent of the concrete *intent recognition provider*.
 - The **Jarvis Runtime** architecture can be easily extended to support new platform connections and computable actions.  Learn more on custom platform and actions definition [here]().
 
 You are now ready to start using Jarvis and [create your first chatbot](Getting-Started)! You can also have a look at the [installation instructions](Installation) to get setup the Jarvis modeling environment. 
@@ -40,9 +40,6 @@ The table below shows the current platforms embedded with the framework, whether
 | ------------------------------------ | ------------------ | ----------------- |
 | [Core](CorePlatform)                 | no                 | Supported         |
 | [Discord](DiscordPlatform)           | yes (intents)      | Supported         |
-| [Generic_Chat](Generic_ChatPlatform) | yes***** (intents) | Under development |
 | [Github](GithubPlatform)             | yes (events)       | Under development |
 | [Log](LogPlatform)                   | no                 | Supported         |
 | [Slack](SlackPlatform)               | yes (intents)      | Supported         |
-
-[*] The *Generic_Chat* platform provides a special *EventProvider* that is set at runtime using the Jarvis configuration. More information on this platform available [here](platforms/Generic_ChatPlatform.md).
