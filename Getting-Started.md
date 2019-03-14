@@ -36,6 +36,9 @@ There are several things going on in this execution file:
 - The third line specifies the **provider** that will be used by the bot to receive user intents. The Slack Platform provides a default *SlackIntentProvider* that listens to public channels and direct messages sent to the bot. Alternative Slack providers can be found in the [Slack Platform page](Slack-Platform).
 - The rest of the execution file define an **execution rule**, that binds an imported intent to actions from the imported platforms. Our rule takes as its input the **HowAreYou** intent previously defined, and binds it to the **Slack.Reply** action, that takes a message as its parameter and sends it to the user using the channel he/she used to interact with the bot.
 
+> **Useful Tips** 
+> The execution editor provides content assist facilities to select the provider to use, the intent to match, as well as the action to execute. Just hit `ctrl + space` to get a list of available keywords.
+
 Saving the `TutorialExecution.execution` file also creates a compiled `TutorialExecution.xmi` file, that will be used later to deploy the chatbot. Note that an execution file can contain as many execution rules as you want, and an intent can be bound to multiple actions by specifying them on new lines.
 
 We have now designed the intents and execution logic of our chatbot, click [here](Deploying-chatbots) to continue this tutorial and configure the chatbot deployment!
