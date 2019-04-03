@@ -6,9 +6,9 @@ Jarvis is composed of two artifacts: a language editor available as a collection
 
 Jarvis Eclipse plugins are developed on top of the **Eclipse Modeling Platform 2018-09**, that can be downloaded from the official [Eclipse website](https://www.eclipse.org/downloads/packages/release/2018-09/r/eclipse-modeling-tools). Note that previous versions of Eclipse should work, but are not officially supported.
 
-The plugins are bundled in an Eclipse update site. You can paste [this link](https://som-research.github.io/jarvis-docs/releases/v1.0.0/update/) to the `Help > Install New Software >Work with` field. This will display the *Jarvis category*, that contains a single feature *Jarvis DSLs*. Select the feature and click `Next`.
+The plugins are bundled in an Eclipse update site. You can paste [this link](https://som-research.github.io/jarvis-docs/releases/v1.0.1/update/) to the `Help > Install New Software >Work with` field. This will display the *Jarvis category*, that contains a single feature *Jarvis DSLs*. Select the feature and click `Next`.
 
-> You can alternatively download the zipped version of the update site [here](https://github.com/SOM-Research/jarvis/releases/download/v1.0.0/jarvis-update-site_1.0.0.zip)
+> You can alternatively download the zipped version of the update site [here](https://github.com/SOM-Research/jarvis/releases/download/v1.0.1/jarvis-update-site_1.0.1.zip)
 
 ![Jarvis Plugins Installation](img/eclipse-update.png)
 
@@ -26,7 +26,7 @@ Once done, restart your Eclipse. You can check that the Jarvis DSLs have been in
 
 ## Download Jarvis Execution Engine
 
-Jarvis execution engine is packaged as a standalone `jar` application that can be downloaded [here](https://github.com/SOM-Research/jarvis/releases/download/v1.0.0/jarvis_1.0.0.jar). You can check that the framework's requirements are fulfilled by running 
+Jarvis execution engine is packaged as a standalone `jar` application that can be downloaded [here](https://github.com/SOM-Research/jarvis/releases/download/v1.0.1/jarvis_1.0.1.jar). You can check that the framework's requirements are fulfilled by running 
 
 ```bash
 $ java -jar jarvis.jar
