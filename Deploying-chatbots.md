@@ -97,7 +97,7 @@ The configuration file contains several information:
 Everything is now ready to deploy and run your bot! Navigate to the folder containing the `jarvis.jar` file, and run the following command:
 
 ```bash
-$ java -jar <path to your configuration>
+$ java -jar jarvis.jar <path to your configuration>
 ```
 
 **Note**: the framework supports relative paths to specify the configuration to load as well as the location of the files in the configuration's properties. However, if you encounter an issue when initializing the runtime engine we recommend to switch to absolute paths.
