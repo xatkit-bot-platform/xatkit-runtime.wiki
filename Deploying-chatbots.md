@@ -80,6 +80,8 @@ jarvis.dialogflow.projectId 		= <Your DialogFlow Project ID>
 jarvis.dialogflow.credentials.path 	= <Path to your Service Account JSON key>
 # Slack configuration
 jarvis.slack.token 			= <Slack Bot User OAuth token>
+# Clean the agent before each execution (development feature)
+jarvis.dialogflow.clean_on_startup = true
 ```
 
 The configuration file contains several information:
@@ -87,9 +89,10 @@ The configuration file contains several information:
 - The **path** to the execution model defined in the [previous part of the tutorial](Getting-Started): this property tells the framework where to load the model that contains the bot's execution logic. Note that you need to provide the **.xmi** file that has been compiled from your *.execution* file.
 - The DialogFlow configuration properties specify the **Project ID** of the agent to use to match user intents, and the **path** to the JSON file generated for the created service account. These information can be retrieved from your Agent configuration page.
 - The Slack configuration property specifies the **User Bot OAuth token** that has been generated after installing your Slack app, and allows the framework to interact with Slack on behalf of the created app.
+- The `clean_on_startup` property allows Jarvis to clean the DialogFlow agent before starting. This feature is useful when developing a bot, and allows to easily re-deploy it. Note that this property should be set to `false` (its default value) when starting production bots that do not need to register their intents.
 
 > **Useful Tips**
-> The paths used in the configuration file can be either absolute or relative. Note that relative paths are resolved based on the `jarvis.jar` location, not the configuration file one (learn more on this issue [here](https://github.com/SOM-Research/jarvis/issues/202))
+> The paths used in the configuration file can be either absolute or relative. Note that relative paths are resolved based on the `properties file folder` location. However, some issues have been reported about relative paths resolution in `properties` files (see [here](https://github.com/SOM-Research/jarvis/issues/202)).
 
 Everything is now ready to deploy and run your bot! Navigate to the folder containing the `jarvis.jar` file, and run the following command:
 
