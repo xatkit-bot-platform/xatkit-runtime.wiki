@@ -42,6 +42,8 @@ The created bot needs to interact with Slack to post messages and reply to users
 
 Navigate to your [Slack App](https://api.slack.com/apps) dashboard, and press `Create New App`. Slack will ask you the name of your app, and the development workspace you want to use for it. Note that you need to be logged in Slack to create new apps, and be part of at least one workspace.
 
+> **Useful Tips** You need to be administrator of at least one Slack workspace to create and add an app. You can create your own workspace to complete this tutorial [here](https://slack.com/create)
+
 ![Create Slack App Form](img/slack/create-app.png)
 
 Navigate to the `Bot Users` tab, and press `Add a Bot User`. Bots are special users in Slack, that have a dedicated set of permissions and scopes (learn more about bot users in the [Slack documentation](https://api.slack.com/bot-users)). 
