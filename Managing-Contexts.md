@@ -51,3 +51,7 @@ Then we define a new `city` **context** created when the intent is matched. This
 We can now match the newly created intent in our `TutorialExecution.execution` file, and access its context value using the `context(context_name)` function.
 
 ![Live in execution rule](img/live-in-execution-rule.png)
+
+
+
+In the [next step of this tutorial](Multi-Platform-Example) we'll see how to create a multi-platform chatbot and deploy it.
