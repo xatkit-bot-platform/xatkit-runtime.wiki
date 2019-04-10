@@ -8,6 +8,10 @@ In this tutorial we will extend our [example chatbot](Getting-Started) with cont
 
 *IntentProvider*s generate *intents* that can be matched in Execution models.  They constitute the interface between the input (messaging) platform and the execution language. In addition to building *intents* to match during the execution, *IntentProviders* also define a set of contexts and values that can be used to tune the conversation. Below is an example of the Slack Platform definition, that defines a single provider **SlackIntentProvider**. This provider creates a **context** `slack` with two parameters: `channel` and `username`. These parameters represent extracted information at the platform level. 
 
+> **Useful Tips** You can find the `.platform` files describing the platforms supports by the core framework [here](https://github.com/SOM-Research/jarvis/tree/master/core_resources/src/main/resources/platforms)
+
+![SlackPlatform](img/slack-platform.png)
+
 We can update our previous execution file to integrate these parameters in order to improve the bot:
 
 ![Access Contexts and Parameters](img/context-access.png)
