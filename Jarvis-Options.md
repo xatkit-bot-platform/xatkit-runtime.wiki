@@ -1,0 +1,28 @@
+Jarvis supports several options that can be set through its *configuration file*. This article describes the available options and their possible values.
+
+**Note**: this article does not present platform-specific options, you can find them in the corresponding platform page.
+
+
+
+## Core Options
+
+These options affect Jarvis behavior independently of the selected *intent recognition provider* and *platforms*. 
+
+| Key                      | Values | Description                                                  | Constraint    |
+| ------------------------ | ------ | ------------------------------------------------------------ | ------------- |
+| `jarvis.execution.model` | String | The path of the execution model to run. This path can be relative or absolute. | **Mandatory** |
+
+## DialogFlow Options
+
+These options allow to customize the underlying DialogFlow *intent recognition provider*. Note that *mandatory* options only concern bots using a DialogFlow *intent recognition provider*.
+
+| Key                                  | Values                                                       | Description                                                  | Constraint                 |
+| ------------------------------------ | ------------------------------------------------------------ | ------------------------------------------------------------ | -------------------------- |
+| `jarvis.dialogflow.projectId`        | String                                                       | The *project ID* of the DialogFlow agent used by the bot (see [here](https://github.com/SOM-Research/jarvis/wiki/Deploying-chatbots) for more information) | **Mandatory**              |
+| `jarvis.dialogflow.credentials.path` | String                                                       | The path of the DialogFlow's credential file that grants access to the agent (see [here](https://github.com/SOM-Research/jarvis/wiki/Deploying-chatbots) for more information) | **Mandatory**              |
+| `jarvis.dialogflow.language`         | String ([DialogFlow language code](https://cloud.google.com/dialogflow-enterprise/docs/reference/language)) | The language used by the DialogFlow agent                    | Optional (default `en-US`) |
+| `jarvis.dialogflow.clean_on_startup` | Boolean                                                      | Deletes all the registered intents and entities when starting the bot. This option allows to easily (re)-deploy bots under development, but also triggers a full re-training of the underlying agent each time the bot is started. | Optional (default `false`) |
+| `jarvis.dialogflow.intent.loading`   | Boolean                                                      | Allows to disable intent loading from the DialogFlow agent. This option is used to reduce the number of queries sent to the DialogFlow API when running Jarvis tests. <br/>**Warning**: disabling intent loading can create consistency issues between the DialogFlow agent and the Jarvis runtime and should not be used in production.<br/>**Note**: this option is automatically set to `false` if `jarvis.dialogflow.clean_on_startup` is `true`. | Optional (default `true`)  |
+| `jarvis.dialogflow.entity.loading`   | Boolean                                                      | Allows to disable entity loading from the DialogFlow agent. This option is used to reduce the number of queries sent to the DialogFlow API when running Jarvis tests.<br/>**Warning**: disabling entity loading can create consistency issues between the DialogFlow agent and the Jarvis runtime and should be not used in production. <br/>**Note**: this option is automatically set to `false` if `jarvis.dialogflow.clean_on_startup` is `true`. | Optional (default `true`)  |
+| `jarvis.dialogflow.context.merge`    | Boolean                                                      | Allows to specify whether to merge Jarvis runtime's contexts into the DialogFlow agent. This option is enabled by default to ensure consistency between the local context and the DialogFlow one. However, bots not using local context and/or Jarvis events can disable this option to improve performances and reduce the number of calls on the DialogFlow API. | Optional (default `true`)  |
+
