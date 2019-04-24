@@ -35,9 +35,8 @@ $ java -jar jarvis.jar
 This should output the following error, because Jarvis requires a configuration file to deploy the chatbot. This will be the topic of the [next part of the tutorial](Getting-Started).
 
 ```bash
-Exception in thread "main" java.lang.IllegalArgumentException: Cannot start Jarvis, please provide a single parameter containing the path of the Jarvis configuration file
-        at fr.inria.atlanmod.commons.Preconditions.checkArgument(Preconditions.java:67)
-        at edu.uoc.som.jarvis.Jarvis.main(Jarvis.java:43)
+Cannot start Jarvis, please provide as parameter the path of the Jarvis configuration file to use (You can check our online tutorial to learn how to setup a bot using Jarvis here: https://github.com/SOM-Research/jarvis/wiki/Deploying-chatbots)
+
 ```
 
 **Note:** Jarvis requires Java 8, you can download it from the [Oracle website](https://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html). Support for Java 9 and 10 is planed for a future release (see [this issue](https://github.com/SOM-Research/jarvis/issues/107) for more information).
