@@ -530,6 +530,8 @@ mvn clean install
 
 This will produce the file `neo4j-platform-jar-with-dependencies.jar` file in the `runtime/target/classes` folder, we will reuse this file in the next section to test our bot.
 
+> **Useful Tip** It may takes a few minutes to build the `neo4j-platform-jar-with-dependencies.jar` file: maven needs to extract all the transitive dependencies from the project's `pom.xml` and insert them in the created jar file.
+
 ## Testing the Bot
 
 We need to define a configuration file to run the designed bot. Create a new `Neo4jBot.properties` file in the project containing our test execution model and fill it with the following content:
