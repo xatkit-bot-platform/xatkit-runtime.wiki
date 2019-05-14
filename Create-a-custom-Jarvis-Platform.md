@@ -114,7 +114,7 @@ Our `pom.xml` file contains two dependencies:
 - `edu.uoc.som.jarvis.core`: the core component of the Jarvis framework that is extended by our platform. Note that this dependency has the `provided` scope, meaning that the `core` component will be available in the classpath at runtime.
 - `org.neo4j.neo4j`: the Neo4j dependency we use to access the database and store our nodes and relationships.
 
-Create a new package `edu.uoc.som.jarvis.neo4j.platform` package in the `neo4j-platform/runtime/src/main/java` folder, and create a new `Neo4jPlatform` class inside it with the following content. **Note**: the path of the create `Neo4jPlatform` is the same as the one defined in the `Neo4jPlatform.platform` file in the first step of this tutorial.
+Create a new package `edu.uoc.som.jarvis.neo4j.platform` package in the `neo4j-platform/runtime/src/main/java` folder, and create a new `Neo4jPlatform` class inside it with the following content. **Note**: the path of the created `Neo4jPlatform` must match the `path` value in the `Neo4jPlatform.platform` file we created in the first step of this tutorial.
 
 ```java
 package edu.uoc.som.jarvis.neo4j.platform;
