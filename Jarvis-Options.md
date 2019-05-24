@@ -11,6 +11,7 @@ These options affect Jarvis behavior independently of the selected *intent recog
 | Key                      | Values | Description                                                  | Constraint    |
 | ------------------------ | ------ | ------------------------------------------------------------ | ------------- |
 | `jarvis.execution.model` | String | The path of the execution model to run. This path can be relative or absolute. | **Mandatory** |
+|`jarvis.recognition.enable_monitoring` | Boolean | Allows to enable/disable intent recognition monitoring | Optional (default `true`) |
 
 ## DialogFlow Options
 
