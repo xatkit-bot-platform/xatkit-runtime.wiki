@@ -22,15 +22,7 @@ There are several benefits in using this modular architecture to specify chatbot
 
 - The **Xatkit Modeling Language**  packages decouple the different dimensions of a chatbot definition, facilitating the reuse of each dimension across several chatbots. As an example, the Slack platform definition (that provides actions to send messages on specific Slack channels) can be reused in all chatbots interacting with Slack.
 - Each sub-language is totally independent of the concrete *intent recognition provider*.
-- The **Xatkit Runtime** architecture can be easily extended to support new platform connections and computable actions.  Learn more on custom platform and actions definition [here]().
-
-## Custom Intent Recognition Providers
-
-Xatkit relies on *intent recognition providers* to translate user inputs into *intents* that can be used by the runtime component to trigger actions. Note that the runtime itself embeds a [DialogFlow](DialogFlow) connector that can be used out of the box to match user intents, but the engine's architecture is generic and can be extended to support new alternatives such as IBM Watson Assistant or Amazon Lex.
-
-## Packaged Platforms
-
-Xatkit provides a set of pre-packaged *platforms* that can be used in your execution models to compute *actions* and/or receive user *intents*. More platforms are available as separate repos in the [Organization](https://github.com/xatkit-bot-platform/).
+- The **Xatkit Runtime** architecture can be easily extended to support new platform connections and computable actions.
 
 # Installing Xatkit
 
