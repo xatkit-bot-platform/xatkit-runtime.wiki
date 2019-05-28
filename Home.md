@@ -24,26 +24,15 @@ There are several benefits in using this modular architecture to specify chatbot
 - Each sub-language is totally independent of the concrete *intent recognition provider*.
 - The **Xatkit Runtime** architecture can be easily extended to support new platform connections and computable actions.  Learn more on custom platform and actions definition [here]().
 
-# Custom Intent Recognition Providers
+## Custom Intent Recognition Providers
 
 Xatkit relies on *intent recognition providers* to translate user inputs into *intents* that can be used by the runtime component to trigger actions. Note that the runtime itself embeds a [DialogFlow](DialogFlow) connector that can be used out of the box to match user intents, but the engine's architecture is generic and can be extended to support new alternatives such as IBM Watson Assistant or Amazon Lex.
 
-# Packaged Platforms
+## Packaged Platforms
 
 Xatkit provides a set of pre-packaged *platforms* that can be used in your execution models to compute *actions* and/or receive user *intents*. More platforms are available as separate repos in the [Organization](https://github.com/xatkit-bot-platform/).
 
-The table below shows the current platforms embedded with the framework, whether they define a *provider*, as well as their development status. Note that each platform has a specific issue label on our [issue tracker](https://github.com/xatkit-bot-platform/xatkit/issues), use them if you have a question related to a specific platform!
-
-| Platform                             | Provider           | Status            |
-| ------------------------------------ | ------------------ | ----------------- |
-| [Core](CorePlatform)                 | no                 | Supported         |
-| [Discord](DiscordPlatform)           | yes (intents)      | Supported         |
-| [Github](GithubPlatform)             | yes (events)       | Under development |
-| [Log](LogPlatform)                   | no                 | Supported         |
-| [Slack](SlackPlatform)               | yes (intents)      | Supported         |
-
-
-#Installing Xatkit
+# Installing Xatkit
 
 Have a look at the [installation instructions](Installation) to setup the Xatkit modeling environment. 
 
