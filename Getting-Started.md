@@ -12,7 +12,7 @@ Create a new project in your Eclipse installation `File > New > Project ...` and
 
 Create a new file `TutorialIntentLibrary.intent` in the `XatkitTutorial` project (`File > New > File`), and confirm in the following pop-up that you want to convert the project into an XText project. Eclipse will then open the *intent* editor we will use to specify our bot's intent. Fill the opened file with the following content:
 
-![Intent Editor](img/intent-editor1.png)
+![Intent Editor](img/xatkit-intent-editor1.png)
 
 This file contains two parts:
 
@@ -27,7 +27,7 @@ We now have a new intent library that contains the **HowAreYou** intent that wil
 
 Create a new file `TutorialExecution.execution` in the `XatkitTutorial` project. This will open the *execution editor* we will use to specify the intent's bindings. Eclipse may ask you again to confirm that you want to convert the project to an XText project, click `yes` and proceed. Fill the opened editor with the following content:
 
-![Execution Editor](img/execution-editor1.png)
+![Execution Editor](img/xatkit-execution-editor1.png)
 
 There are several things going on in this execution file:
 
