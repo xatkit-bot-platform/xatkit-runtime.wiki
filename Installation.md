@@ -32,6 +32,8 @@ Jarvis execution engine is packaged as a standalone `jar` application that can b
 $ java -jar jarvis.jar
 ```
 
+(if needed, replace jarvis.jar with the exact name of your jarvis jar file)
+
 This should output the following error, because Jarvis requires a configuration file to deploy the chatbot. This will be the topic of the [next part of the tutorial](Getting-Started).
 
 ```bash
@@ -39,6 +41,6 @@ Cannot start Jarvis, please provide as parameter the path of the Jarvis configur
 
 ```
 
-**Note:** Xatkit requires Java 8, you can download it from the [Oracle website](https://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html). Support for Java 9 and 10 is planed for a future release (see [this issue](https://github.com/jarvis-bot-platform/jarvis/issues/107) for more information).
+**Note:** Xatkit requires Java 8, you can download it from the [Oracle website](https://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html). Support for Java 9 and 10 is planed for a future release (see [this issue](https://github.com/xatkit-bot-platform/xatkit/issues/107) for more information).
 
 Click [here](Getting-Started) to continue this tutorial and create your first bot with Xatkit!
