@@ -1,4 +1,4 @@
-Welcome to the jarvis wiki!
+Welcome to the Xatkit wiki!
 
 Xatkit is a generic bot platform that embeds a dedicated **chatbot-specific modeling language** to specify user intentions and received events, and bind them to computable actions. The modeled chatbot definition is handled by the **Xatkit Runtime Engine**, which automatically manages its deployment and execution.
 
@@ -24,8 +24,6 @@ There are several benefits in using this modular architecture to specify chatbot
 - Each sub-language is totally independent of the concrete *intent recognition provider*.
 - The **Xatkit Runtime** architecture can be easily extended to support new platform connections and computable actions.  Learn more on custom platform and actions definition [here]().
 
-You are now ready to start using Xatkit and [create your first chatbot](Getting-Started)! You can also have a look at the [installation instructions](Installation) to get setup the Xatkit modeling environment. 
-
 # Custom Intent Recognition Providers
 
 Xatkit relies on *intent recognition providers* to translate user inputs into *intents* that can be used by the runtime component to trigger actions. Note that the runtime itself embeds a [DialogFlow](DialogFlow) connector that can be used out of the box to match user intents, but the engine's architecture is generic and can be extended to support new alternatives such as IBM Watson Assistant or Amazon Lex.
@@ -43,3 +41,14 @@ The table below shows the current platforms embedded with the framework, whether
 | [Github](GithubPlatform)             | yes (events)       | Under development |
 | [Log](LogPlatform)                   | no                 | Supported         |
 | [Slack](SlackPlatform)               | yes (intents)      | Supported         |
+
+
+#Installing Xatkit
+
+Have a look at the [installation instructions](Installation) to setup the Xatkit modeling environment. 
+
+# Create your first chatbot
+
+You are now ready to start using Xatkit and [create your first chatbot](Getting-Started)! 
+
+
