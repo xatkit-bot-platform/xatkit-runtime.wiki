@@ -8,9 +8,9 @@ Spend more time on your conversation design, and let the framework manage the te
 
 The figure below shows the overview of the Xatkit framework. A chatbot designer specifies the chatbot under construction using the **Xatkit Modeling Language**, that defines three packages:
 
-- **Intent Package** to describe the user intentions using training sentences, contextual information extraction, and matching conditions ([learn more]()).
-- **Platform Package** to specify the possible actions available in the potential target platforms, including those existing only on specific environments, e.g. posting a message on a Slack channel, opening an issue on Github, etc ([learn more]()).
-- **Execution Package** to bind user intentions to actions as part of the chatbot behavior definition, e.g. sending a welcome message to the user when he *intents* to initiate the conversation ([learn more]()).
+- **Intent Package** to describe the user intentions using training sentences, contextual information extraction, and matching conditions.
+- **Platform Package** to specify the possible actions available in the potential target platforms, including those existing only on specific environments, e.g. posting a message on a Slack channel, opening an issue on Github, etc.
+- **Execution Package** to bind user intentions to actions as part of the chatbot behavior definition, e.g. sending a welcome message to the user when he *intents* to initiate the conversation.
 
 ![Xatkit Overview](img/xatkit-overview.png)
 
@@ -34,7 +34,7 @@ Xatkit relies on *intent recognition providers* to translate user inputs into *i
 
 Xatkit provides a set of pre-packaged *platforms* that can be used in your execution models to compute *actions* and/or receive user *intents*. More platforms are available as separate repos in the [Organization](https://github.com/xatkit-bot-platform/).
 
-The table below shows the current platforms embedded with the framework, whether they define a *provider*, as well as their development status. Note that each platform has a specific issue label on our [issue tracker](https://github.com/SOM-Research/jarvis/issues), use them if you have a question related to a specific platform!
+The table below shows the current platforms embedded with the framework, whether they define a *provider*, as well as their development status. Note that each platform has a specific issue label on our [issue tracker](https://github.com/xatkit-bot-platform/xatkit/issues), use them if you have a question related to a specific platform!
 
 | Platform                             | Provider           | Status            |
 | ------------------------------------ | ------------------ | ----------------- |
