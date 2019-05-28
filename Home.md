@@ -32,4 +32,8 @@ Have a look at the [installation instructions](Installation) to setup the Xatkit
 
 You are now ready to start using Xatkit and [create your first chatbot](Getting-Started)! 
 
+# Deploy your first chatbot
+
+Once the chatbot is defined, you can follow with these [deployment instructions](Deploying-chatbots)
+
 
