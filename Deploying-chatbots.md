@@ -50,11 +50,11 @@ Navigate to the `Bot Users` tab, and press `Add a Bot User`. Bots are special us
 
 Edit the *display name* of your application (i.e. the name shown to the users of the workspace it is installed in) and its *default name*. You can also specify if the bot should be always shown as online, or if its status is automatically updated based on its usage of the Slack API. Press `Add Bot User` to register the application as a Slack bot.
 
-![Bot User Information Form](img/slack/bot-info.png)
+![Bot User Information Form](img/slack/bot-info-xatkit.png)
 
 We now need to setup the permissions of our app, to do so navigate to the `OAuth & Permission` tab, and select `Send messages as XatkitTutorial` in the `Select Permission Scopes` dropdown menu, then press `Save Changes`. This allows the created bot to post messages in Slack's channels, note that advanced bots may require additional permissions to perform advanced Slack actions such as creating a channel, or reading messages in private channels.
 
-![Slack App Scope Permissions](img/slack/app-scopes.png)
+![Slack App Scope Permissions](img/slack/app-scopes-xatkit.png)
 
 Finally, press `Install App to Workspace` at the top of the page, and select the workspace where you want to install your app. Note that you need to have the permission to install new apps in this workspace.
 
