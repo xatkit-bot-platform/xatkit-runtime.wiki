@@ -1,16 +1,16 @@
-Jarvis provides a modular architecture that can be extended with new platforms and integrated in existing applications. In this tutorial we will see how to create a new platform that can be used to store data in [Neo4j](https://neo4j.com/).
+Xatkit provides a modular architecture that can be extended with new platforms and integrated in existing applications. In this tutorial we will see as an example how to create a new platform that can be used to store data in [Neo4j](https://neo4j.com/).
 
 *Duration: 45 minutes*
 
 ## Installation
 
-This tutorial requires to have an Eclipse application with the Jarvis plugins installed. Check [this tutorial](Installation) to learn how to install them.
+This tutorial requires to have an Eclipse application with the Xatkit plugins installed. Check [this tutorial](Installation) to learn how to install them.
 
-Creating custom platforms requires to have a local build of the framework installed in your maven `.m2` repository. To do so, clone the [Jarvis repository](https://github.com/SOM-Research/jarvis) and run the following commands:
+Creating custom platforms requires to have a local build of the framework installed in your maven `.m2` repository. To do so, clone the [Xatkit repository](https://github.com/xatkit-bot-platform/xatkit) and run the following commands:
 
 ```bash
-git clone https://github.com/SOM-Research/jarvis
-cd jarvis
+git clone https://github.com/xatkit-bot-platform/xatkit
+cd xatkit
 mvn clean install -DskipTests
 ```
 
@@ -18,7 +18,7 @@ mvn clean install -DskipTests
 
 > **Useful Tips** Creating custom platforms does not require to have a local build of the eclipse plugins. You can reuse your Eclipse installation from the previous tutorials.
 
-We are aware that building Jarvis locally can be painful to newcomers, we plan to distribute the framework on Maven central to ease the process of creating new platforms. You can track the progresses of this feature [here](https://github.com/SOM-Research/jarvis/issues/217).
+We are aware that building Jarvis locally can be painful to newcomers, we plan to distribute the framework on Maven central to ease the process of creating new platforms. You can track the progress of this feature [here](https://github.com/xatkit-bot-platform/xatkit/issues/217).
 
 Once Jarvis sources are compiled and installed, create a new folder that will contain the different parts of our Neo4j platform:
 
@@ -30,17 +30,17 @@ mkdir neo4j-platform
 
 The first step of this tutorial is the creation of the `.platform` file that will be imported by our execution models. 
 
-Create a new project in Eclipse by navigating `File > New > Project` and select `Project`  in the `General` menu. Set the `Project name` to `platform`, untick the `Use default location` check box, and set the project's `location`  to the following folder: `neo4j-platform/platform`.
+Create a new project in Eclipse by navigating `File > New > Project` and select `Project`  in the `General` menu. Set the `Project name` to `platform`, untick the `Use default location` checkbox, and set the project's `location`  to the following folder: `neo4j-platform/platform`.
 
-Create a new file at the root of this project and name it `Neo4jPlatform.platform`. Confirm in the following pop-up that you want to convert the project into a XText project. Eclipse will then open the *platform editor* we will use to specify the actions of our Neo4j platform. Fill the opened file with the following content:
+Create a new file at the root of this project and name it `Neo4jPlatform.platform`. Confirm in the following pop-up that you want to convert the project into an XText project. Eclipse will then open the *platform editor* we will use to specify the actions of our Neo4j platform. Fill the opened file with the following content:
 
 ![Neo4jPlatform file](img/neo4j-platform.png)
 
-This file contains several information:
+This file contains several pieces of information:
 
 - The first line sets the name of the platform. It is a good practice to use the file name as the name of the platform.
-- The second line sets the *path* of the platform. This path corresponds to the location of the Java class that will be loaded at runtime by Jarvis to create the concrete platform and compute the actions. In this example we used the `edu.uoc.som.jarvis` prefix that is commonly used across the Jarvis projects. We will reuse this path in the next part of this tutorial.
-- The remaining lines corresponds to the available actions in our platform. In this tutorial we focus on three actions that can be computed over the underlying Neo4j database (note that this tutorial does not require any knowledge of Neo4j's API or graph database, if you want to learn more about these databases check the [Neo4j website](http://neo4j.com/)): 
+- The second line sets the *path* of the platform. This path corresponds to the location of the Java class that will be loaded at runtime by Jarvis to create the concrete platform and compute the actions. In this example, we used the `edu.uoc.som.jarvis` prefix that is commonly used across the Xatkit projects. We will reuse this path in the next part of this tutorial.
+- The remaining lines correspond to the available actions in our platform. In this tutorial we focus on three actions that can be computed over the underlying Neo4j database (note that this tutorial does not require any knowledge of Neo4j's API or graph databases, if you want to learn more about these databases check the [Neo4j website](http://neo4j.com/)): 
   - **CreateNode**: creates a new node in the database with the provided *label*
   - **AddProperty**: sets a new property to the provided *node* with the given *key* and *value*
   - **CreateRelationship**: creates a directed relationship between the provided *nodes* and labels it with the provided *label*
