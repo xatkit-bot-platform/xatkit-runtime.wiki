@@ -19,7 +19,7 @@ This file contains two parts:
 - The **Library** name, which is a unique identifier that will be used later to manipulate user intents. Note that it is a good practice to use the same name for the library file and the library definition.
 - An named *Intent* definition: **HowAreYou** that contains a set of *inputs*, that corresponds to the intent's training sentences. In this example we defined three alternative training sentences that can be used by the user.
 
-Save the `TutorialLibrary.intent` file. This will generate a new file at the root of the project: `TutorialIntent.xmi`, which contains the compiled version of the library. These compiled file should not be manipulated directly, and are re-generated every time the library is saved.
+Save the `TutorialLibrary.intent` file. This will generate a new file at the root of the project: `TutorialIntent.xmi`, which contains the compiled version of the library. This compiled file should not be manipulated directly, and is re-generated every time the library is saved.
 
 ## Bind Intents to Actions
 
