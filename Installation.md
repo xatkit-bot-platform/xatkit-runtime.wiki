@@ -10,7 +10,7 @@ The plugins are bundled in an Eclipse update site. You can paste [this link](htt
 
 > You can alternatively download the zipped version of the update site [here](https://github.com/xatkit-bot-platform/xatkit/releases/download/v1.0.1/xatkit-update-site_1.0.1.zip)
 
-![Xatkit Plugins Installation](img/eclipse-update.png)
+![Xatkit Plugins Installation](img/eclipse-update-xatkit.png)
 
 Eclipse will compute the dependencies and present a summary of the installation (since the feature is self-contained this summary should only contain the one selected before), click on `Next`,  accept the terms of the license, and click on `finish`.
 
