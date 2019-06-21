@@ -20,24 +20,24 @@ During the installation a warning pop-up will appear, asking if you are sure you
 
 Once done, restart your Eclipse. You can check that the Xatkit DSLs have been installed correctly by navigating to `Help > About Eclipse IDE > Installation Details > Installed Software`, and check that there is an entry named `Jarvis DSLs`.
 
-![Installed Xatkit DSLs](img/installed-jarvis-dsls.png)
+![Installed Xatkit DSLs](img/installed-xatkit-dsls.png)
 
 
 
 ## Download Xatkit Execution Engine
 
-Jarvis execution engine is packaged as a standalone `jar` application that can be downloaded [here](https://github.com/xatkit-bot-platform/xatkit/releases/download/v1.0.1/xatkit_1.0.1.jar). You can check that the framework's requirements are fulfilled by running 
+Xatkit execution engine is packaged as a standalone `jar` application that can be downloaded [here](https://github.com/xatkit-bot-platform/xatkit/releases/download/v1.0.1/xatkit_1.0.1.jar). You can check that the framework's requirements are fulfilled by running 
 
 ```bash
-$ java -jar jarvis.jar
+$ java -jar xatkit.jar
 ```
 
-(if needed, replace jarvis.jar with the exact name of your jarvis jar file)
+(if needed, replace xatkit.jar with the exact name of your xatkit jar file)
 
-This should output the following error, because Jarvis requires a configuration file to deploy the chatbot. This will be the topic of the [next part of the tutorial](Getting-Started).
+This should output the following error, because Xatkit requires a configuration file to deploy the chatbot. This will be the topic of the [next part of the tutorial](Getting-Started).
 
 ```bash
-Cannot start Jarvis, please provide as parameter the path of the Jarvis configuration file to use (You can check our online tutorial to learn how to setup a bot using Jarvis here: https://github.com/jarvis-bot-platform/jarvis/wiki/Deploying-chatbots)
+Cannot start Xatkit, please provide as parameter the path of the Xatkit configuration file to use (You can check our online tutorial to learn how to setup a bot using Xatkit here: https://github.com/xatkit-bot-platform/xatkit/wiki/Deploying-chatbots)
 
 ```
 
