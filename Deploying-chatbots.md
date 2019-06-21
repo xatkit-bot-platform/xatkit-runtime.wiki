@@ -76,7 +76,7 @@ $ touch xatkit-tutorial.properties
 
 ```properties
 # Execution file describing the bot's logic
-jarvis.execution.model 			= <Path to the TutorialExecution.xmi file>
+xatkit.execution.model 			= <Path to the TutorialExecution.xmi file>
 # DialogFlow configuration
 jarvis.dialogflow.projectId 		= <Your DialogFlow Project ID>
 jarvis.dialogflow.credentials.path 	= <Path to your Service Account JSON key>
