@@ -8,7 +8,7 @@ Xatkit Eclipse plugins are developed on top of the **Eclipse Modeling Platform 2
 
 The plugins are bundled in an Eclipse update site. You can paste [this link](https://xatkit-bot-platform.github.io/xatkit-docs/releases/v1.0.1/update/) to the `Help > Install New Software >Work with` field. This will display the *Jarvis category*, that contains a single feature *Jarvis DSLs*. Select the feature and click `Next`.
 
-> You can alternatively download the zipped version of the update site [here](https://github.com/jarvis-bot-platform/jarvis/releases/download/v1.0.1/jarvis-update-site_1.0.1.zip)
+> You can alternatively download the zipped version of the update site [here](https://github.com/xatkit-bot-platform/xatkit/releases/download/v1.0.1/xatkit-update-site_1.0.1.zip)
 
 ![Xatkit Plugins Installation](img/eclipse-update.png)
 
@@ -26,7 +26,7 @@ Once done, restart your Eclipse. You can check that the Xatkit DSLs have been in
 
 ## Download Xatkit Execution Engine
 
-Jarvis execution engine is packaged as a standalone `jar` application that can be downloaded [here](https://github.com/jarvis-bot-platform/jarvis/releases/download/v1.0.1/jarvis_1.0.1.jar). You can check that the framework's requirements are fulfilled by running 
+Jarvis execution engine is packaged as a standalone `jar` application that can be downloaded [here](https://github.com/xatkit-bot-platform/xatkit/releases/download/v1.0.1/xatkit_1.0.1.jar). You can check that the framework's requirements are fulfilled by running 
 
 ```bash
 $ java -jar jarvis.jar
