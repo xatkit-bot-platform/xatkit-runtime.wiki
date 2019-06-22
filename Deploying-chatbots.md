@@ -78,12 +78,12 @@ $ touch xatkit-tutorial.properties
 # Execution file describing the bot's logic
 xatkit.execution.model 			= <Path to the TutorialExecution.xmi file>
 # DialogFlow configuration
-jarvis.dialogflow.projectId 		= <Your DialogFlow Project ID>
-jarvis.dialogflow.credentials.path 	= <Path to your Service Account JSON key>
+xatkit.dialogflow.projectId 		= <Your DialogFlow Project ID>
+xatkit.dialogflow.credentials.path 	= <Path to your Service Account JSON key>
 # Slack configuration
-jarvis.slack.token 			= <Slack Bot User OAuth token>
+xatkit.slack.token 			= <Slack Bot User OAuth token>
 # Clean the agent before each execution (development feature)
-jarvis.dialogflow.clean_on_startup = true
+xatkit.dialogflow.clean_on_startup = true
 ```
 
 The configuration file contains several information:
@@ -99,7 +99,7 @@ The configuration file contains several information:
 Everything is now ready to deploy and run your bot! Navigate to the folder containing the `jarvis.jar` file, and run the following command:
 
 ```bash
-$ java -jar jarvis.jar <path to your configuration>
+$ java -jar xatkit.jar <path to your configuration>
 ```
 
 **Note**: the framework supports relative paths to specify the configuration to load as well as the location of the files in the configuration's properties. However, if you encounter an issue when initializing the runtime engine we recommend to switch to absolute paths.
@@ -109,9 +109,9 @@ Xatkit will read the configuration file and initialize its runtime engine with t
 ```
 [INFO]  16:05:56,648 - Starting ML Engine Training (this may take a few minutes)
 [INFO]  16:06:04,057 - ML Engine Training completed
-[INFO]  16:06:04,058 - Starting JarvisServer
-[INFO]  16:06:04,060 - JarvisServer started, listening on 0.0.0.0/0.0.0.0:5000
-[INFO]  16:06:04,061 - Jarvis bot started
+[INFO]  16:06:04,058 - Starting XatkitServer
+[INFO]  16:06:04,060 - XatkitServer started, listening on 0.0.0.0/0.0.0.0:5000
+[INFO]  16:06:04,061 - Xatkit bot started
 ```
 
 You can test your created bot by opening your Slack workspace, and send a direct message to the `Xatkittutorial` user.
