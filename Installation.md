@@ -6,9 +6,9 @@ Xatkit is composed of two artifacts: a language editor available as a collection
 
 Xatkit Eclipse plugins are developed on top of the **Eclipse Modeling Platform 2018-09**, that can be downloaded from the official [Eclipse website](https://www.eclipse.org/downloads/packages/release/2019-03/r/eclipse-modeling-tools). Note that previous versions of Eclipse should work, but are not officially supported.
 
-The plugins are bundled in an Eclipse update site. You can paste [this link](https://xatkit-bot-platform.github.io/xatkit-docs/releases/v1.0.1/update/) to the `Help > Install New Software >Work with` field. This will display the *Jarvis category*, that contains a single feature *Jarvis DSLs*. Select the feature and click `Next`.
+The plugins are bundled in an Eclipse update site. You can paste [this link](https://xatkit-bot-platform.github.io/xatkit-docs/releases/v2.0.0/update/) to the `Help > Install New Software >Work with` field. This will display the *Jarvis category*, that contains a single feature *Jarvis DSLs*. Select the feature and click `Next`.
 
-> You can alternatively download the zipped version of the update site [here](https://github.com/xatkit-bot-platform/xatkit/releases/download/v1.0.1/xatkit-update-site_1.0.1.zip)
+> You can alternatively download the zipped version of the update site [here](https://github.com/xatkit-bot-platform/xatkit/releases/download/Latest/xatkit-update-site_2.0.0.zip)
 
 ![Xatkit Plugins Installation](img/eclipse-update-xatkit.png)
 
@@ -26,7 +26,7 @@ Once done, restart your Eclipse. You can check that the Xatkit DSLs have been in
 
 ## Download Xatkit Execution Engine
 
-Xatkit execution engine is packaged as a standalone `jar` application that can be downloaded [here](https://github.com/xatkit-bot-platform/xatkit/releases/download/v1.0.1/xatkit_1.0.1.jar). You can check that the framework's requirements are fulfilled by running 
+Xatkit execution engine is packaged as a standalone `jar` application that can be downloaded [here](https://github.com/xatkit-bot-platform/xatkit/releases/download/Latest/xatkit_2.0.0.jar). You can check that the framework's requirements are fulfilled by running 
 
 ```bash
 $ java -jar xatkit.jar
@@ -41,6 +41,6 @@ Cannot start Xatkit, please provide as parameter the path of the Xatkit configur
 
 ```
 
-**Note:** Xatkit requires Java 8, you can download it from the [Oracle website](https://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html). Support for Java 9 and 10 is planed for a future release (see [this issue](https://github.com/xatkit-bot-platform/xatkit/issues/107) for more information).
+**Note:** Xatkit requires Java 8, you can download it from the [Oracle website](https://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html). Support later Java versions is planed for a future release (see [this issue](https://github.com/xatkit-bot-platform/xatkit/issues/107) for more information).
 
 Click [here](Getting-Started) to continue this tutorial and create your first bot with Xatkit!
