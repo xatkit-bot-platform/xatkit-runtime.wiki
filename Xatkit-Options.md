@@ -13,6 +13,7 @@ These options affect Jarvis behavior independently of the selected *intent recog
 | `xatkit.execution.model` | String | The path of the execution model to run. This path can be relative or absolute. | **Mandatory** |
 |`xatkit.recognition.enable_monitoring` | Boolean | Allows to enable/disable intent recognition monitoring | Optional (default `true`) |
 |`xatkit.data.directory` | String | The path of the directory used to store execution data | Optional (default `./data`) |
+|`xatkit.server.port` | Integer | The port used by the Xatkit server to receive events and expose services | Optional (default 5000) |
 
 ## DialogFlow Options
 
