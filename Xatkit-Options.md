@@ -14,6 +14,7 @@ These options affect Jarvis behavior independently of the selected *intent recog
 |`xatkit.recognition.enable_monitoring` | Boolean | Allows to enable/disable intent recognition monitoring | Optional (default `true`) |
 |`xatkit.data.directory` | String | The path of the directory used to store execution data | Optional (default `./data`) |
 |`xatkit.server.port` | Integer | The port used by the Xatkit server to receive events and expose services | Optional (default 5000) |
+|`xatkit.server.public_url` | String | The public URL of the deployed Xatkit server. This value is used to deploy the admin test bot and connect it to the running Xatkit instance. | Optional (the bot will be accessible at  `http://localhost:5000` if not specified) |
 
 ## DialogFlow Options
 
