@@ -1,8 +1,5 @@
 Xatkit supports several options that can be set through its *configuration file*. This article describes the available options and their possible values.
 
-**Note**: this article does not present platform-specific options, you can find them in the corresponding platform page.
-
-
 
 ## Core Options
 
