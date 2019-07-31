@@ -36,3 +36,29 @@ These options allow to customize the underlying Slack platform. Note that *manda
 | ------------------------------------ | ------------------------------------------------------------ | ------------------------------------------------------------ | -------------------------- |
 | `xatkit.slack.token` | String | The Slack API token to use to receive and send messages. | Mandatory |
 | `xatkit.slack.ignore_fallback_on_group_channels` | Boolean | Allows to disable actions related to fallback intents in group channels. | Optional (Default `false`) |
+
+## Github Options
+
+These options allow to customize the underlying Github platform. Note that *mandatory* options only concern bots using a Github paltform.
+
+| Key                                  | Values                                                       | Description                                                  | Constraint                 |
+| ------------------------------------ | ------------------------------------------------------------ | ------------------------------------------------------------ | -------------------------- |
+| `xatkit.github.username` | String | The account name used by the bot to connect to the Github API | Optional if `xatkit.github.oauth.token` is specified |
+| `xatkit.github.password` | String | The account password used by the bot to connect to the Github API | Optional if `xatkit.github.oauth.token` is specified |
+| `xatkit.github.oauth.token` | String | The oauth token used by the bot to connect to the Github API | Optional if `xatkit.github.username` and `xatkit.github.password` are provided |
+
+## Giphy Options
+
+These options allow to customize the underlying Giphy platform. Note that *mandatory* options only concern bots using a Giphy paltform.
+
+| Key                                  | Values                                                       | Description                                                  | Constraint                 |
+| ------------------------------------ | ------------------------------------------------------------ | ------------------------------------------------------------ | -------------------------- |
+| `xatkit.giphy.token` | String | The API token used by the bot to query Giphy's endpoints | Mandatory |
+
+## Discord Options
+
+These options allow to customize the underlying Discord platform. Note that *mandatory* options only concern bots using a Discord paltform.
+
+| Key                                  | Values                                                       | Description                                                  | Constraint                 |
+| ------------------------------------ | ------------------------------------------------------------ | ------------------------------------------------------------ | -------------------------- |
+| `xatkit.discord.token` | String | The API token used by the bot to receive and post messages on Discord | Mandatory |
