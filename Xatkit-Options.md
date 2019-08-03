@@ -35,16 +35,6 @@ These options allow to customize the underlying DialogFlow *intent recognition p
 | `xatkit.dialogflow.context.merge`    | Boolean                                                      | Allows to specify whether to merge Jarvis runtime's contexts into the DialogFlow agent. This option is enabled by default to ensure consistency between the local context and the DialogFlow one. However, bots not using local context and/or Jarvis events can disable this option to improve performances and reduce the number of calls on the DialogFlow API. | Optional (default `true`)  |
 | `xatkit.dialogflow.followup.lifespan` | Integer | Allows to change the default lifespan used for followup intent's out contexts | Optional (default `2`) |
 
-## Github Options
-
-These options allow to customize the underlying Github platform. Note that *mandatory* options only concern bots using a Github paltform.
-
-| Key                                  | Values                                                       | Description                                                  | Constraint                 |
-| ------------------------------------ | ------------------------------------------------------------ | ------------------------------------------------------------ | -------------------------- |
-| `xatkit.github.username` | String | The account name used by the bot to connect to the Github API | Optional if `xatkit.github.oauth.token` is specified |
-| `xatkit.github.password` | String | The account password used by the bot to connect to the Github API | Optional if `xatkit.github.oauth.token` is specified |
-| `xatkit.github.oauth.token` | String | The oauth token used by the bot to connect to the Github API | Optional if `xatkit.github.username` and `xatkit.github.password` are provided |
-
 ## Discord Options
 
 These options allow to customize the underlying Discord platform. Note that *mandatory* options only concern bots using a Discord paltform.
