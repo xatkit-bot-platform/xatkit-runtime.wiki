@@ -33,15 +33,6 @@ These options allow to customize the underlying DialogFlow *intent recognition p
 | `xatkit.dialogflow.context.merge`    | Boolean                                                      | Allows to specify whether to merge Jarvis runtime's contexts into the DialogFlow agent. This option is enabled by default to ensure consistency between the local context and the DialogFlow one. However, bots not using local context and/or Jarvis events can disable this option to improve performances and reduce the number of calls on the DialogFlow API. | Optional (default `true`)  |
 | `xatkit.dialogflow.followup.lifespan` | Integer | Allows to change the default lifespan used for followup intent's out contexts | Optional (default `2`) |
 
-## Slack Options
-
-These options allow to customize the underlying Slack platform. Note that *mandatory* options only concern bots using a Slack paltform.
-
-| Key                                  | Values                                                       | Description                                                  | Constraint                 |
-| ------------------------------------ | ------------------------------------------------------------ | ------------------------------------------------------------ | -------------------------- |
-| `xatkit.slack.token` | String | The Slack API token to use to receive and send messages. | Mandatory |
-| `xatkit.slack.ignore_fallback_on_group_channels` | Boolean | Allows to disable actions related to fallback intents in group channels. | Optional (Default `false`) |
-
 ## Github Options
 
 These options allow to customize the underlying Github platform. Note that *mandatory* options only concern bots using a Github paltform.
