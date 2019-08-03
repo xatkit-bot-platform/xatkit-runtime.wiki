@@ -1,4 +1,6 @@
-Xatkit supports several options that can be set through its *configuration file*. This article describes the available options and their possible values.
+Xatkit supports several options that can be set through its *configuration file*. This article describes the available options of the **core** component and their possible values.
+
+**Note:** platform-specific options are detailed in the wiki of the platform repository.
 
 
 ## Core Options
