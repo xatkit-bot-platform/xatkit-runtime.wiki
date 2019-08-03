@@ -45,14 +45,6 @@ These options allow to customize the underlying Github platform. Note that *mand
 | `xatkit.github.password` | String | The account password used by the bot to connect to the Github API | Optional if `xatkit.github.oauth.token` is specified |
 | `xatkit.github.oauth.token` | String | The oauth token used by the bot to connect to the Github API | Optional if `xatkit.github.username` and `xatkit.github.password` are provided |
 
-## Giphy Options
-
-These options allow to customize the underlying Giphy platform. Note that *mandatory* options only concern bots using a Giphy paltform.
-
-| Key                                  | Values                                                       | Description                                                  | Constraint                 |
-| ------------------------------------ | ------------------------------------------------------------ | ------------------------------------------------------------ | -------------------------- |
-| `xatkit.giphy.token` | String | The API token used by the bot to query Giphy's endpoints | Mandatory |
-
 ## Discord Options
 
 These options allow to customize the underlying Discord platform. Note that *mandatory* options only concern bots using a Discord paltform.
