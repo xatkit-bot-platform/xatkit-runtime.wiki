@@ -34,11 +34,3 @@ These options allow to customize the underlying DialogFlow *intent recognition p
 | `xatkit.dialogflow.entity.loading`   | Boolean                                                      | Allows to disable entity loading from the DialogFlow agent. This option is used to reduce the number of queries sent to the DialogFlow API when running Jarvis tests.<br/>**Warning**: disabling entity loading can create consistency issues between the DialogFlow agent and the Jarvis runtime and should be not used in production. <br/>**Note**: this option is automatically set to `false` if `jarvis.dialogflow.clean_on_startup` is `true`. | Optional (default `true`)  |
 | `xatkit.dialogflow.context.merge`    | Boolean                                                      | Allows to specify whether to merge Jarvis runtime's contexts into the DialogFlow agent. This option is enabled by default to ensure consistency between the local context and the DialogFlow one. However, bots not using local context and/or Jarvis events can disable this option to improve performances and reduce the number of calls on the DialogFlow API. | Optional (default `true`)  |
 | `xatkit.dialogflow.followup.lifespan` | Integer | Allows to change the default lifespan used for followup intent's out contexts | Optional (default `2`) |
-
-## Discord Options
-
-These options allow to customize the underlying Discord platform. Note that *mandatory* options only concern bots using a Discord paltform.
-
-| Key                                  | Values                                                       | Description                                                  | Constraint                 |
-| ------------------------------------ | ------------------------------------------------------------ | ------------------------------------------------------------ | -------------------------- |
-| `xatkit.discord.token` | String | The API token used by the bot to receive and post messages on Discord | Mandatory |
