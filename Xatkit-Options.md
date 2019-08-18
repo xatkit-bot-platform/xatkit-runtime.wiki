@@ -3,6 +3,8 @@ Xatkit supports several options that can be set through its *configuration file*
 *Xatkit Tip: starting Xatkit from environment variables*
 > Xatkit can be started without a `.properties` file, and use the environment variables to retrieve its property values. This is interesting in a Docker context, where environment variables can be easily set for each Docker instance. In this case the environment variables must be upper cased, `.` must be replaced by `_`, and properties containing relative paths should be refactored into absolute paths. For example, `xatkit.execution.model = ./MyExecutionModel.xmi` should be defined as the environment variable `XATKIT_EXECUTION_MODEL = <absolute path to MyExecutionModel.xmi>`.
 
+> The only exceptions are `xatkit.libraries.custom.<alias name>` and `xatkit.platforms.custom.<alias name>` that should be replaced by `XATKIT_LIBRARIES_CUSTOM_<alias name>` and `XATKIT_PLATFORMS_CUSTOM_<alias name>` with `<alias names>` *being strictly equal* (including case) to the ones defined in the execution file.  
+
 
 ## Core Options
 
