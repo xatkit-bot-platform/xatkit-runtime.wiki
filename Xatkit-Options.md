@@ -8,7 +8,7 @@ Xatkit supports several options that can be set through its *configuration file*
 
 ## Core Options
 
-These options affect Jarvis behavior independently of the selected *intent recognition provider* and *platforms*. 
+These options affect Xatkit behavior independently of the selected *intent recognition provider* and *platforms*. 
 
 | Key                      | Values | Description                                                  | Constraint    |
 | ------------------------ | ------ | ------------------------------------------------------------ | ------------- |
