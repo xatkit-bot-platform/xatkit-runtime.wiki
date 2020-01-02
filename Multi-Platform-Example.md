@@ -1,3 +1,5 @@
+**This article is deprecated, and will be moved shortly to the [Xatkit wiki](https://github.com/xatkit-bot-platform/xatkit/wiki)**
+
 In this tutorial we show how to create a multi-platform bot and how to deploy it. You can download the complete example from the [github repository](https://github.com/SOM-Research/jarvis/tree/master/examples/tutorial/multi-platform/MultiPlatform).
 
 *Duration: 30 minutes*
