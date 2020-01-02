@@ -1,3 +1,5 @@
+**This article is deprecated, and will be moved shortly to the [Xatkit wiki](https://github.com/xatkit-bot-platform/xatkit/wiki)**
+
 Welcome to the Xatkit wiki!
 
 Xatkit is a generic bot platform that embeds a dedicated **chatbot-specific modeling language** to specify user intentions and received events, and bind them to computable actions. The modeled chatbot definition is handled by the **Xatkit Runtime Engine**, which automatically manages its deployment and execution.
