@@ -1,3 +1,5 @@
+**This article is deprecated, and will be moved shortly to the [Xatkit wiki](https://github.com/xatkit-bot-platform/xatkit/wiki)**
+
 Xatkit provides a modular architecture that can be extended with new platforms and integrated in existing applications. In this tutorial we will see as an example how to create a new platform that can be used to store data in [Neo4j](https://neo4j.com/).
 
 *Duration: 45 minutes*
