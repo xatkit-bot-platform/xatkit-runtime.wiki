@@ -1,3 +1,5 @@
+**This article is deprecated, and will be moved shortly to the [Xatkit wiki](https://github.com/xatkit-bot-platform/xatkit/wiki)**
+
 This page details how to import jarvis' language projects into an existing Eclipse workspace.
 
 # Requirements
